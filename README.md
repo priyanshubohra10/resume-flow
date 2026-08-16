@@ -17,11 +17,11 @@ ResumeFlow is a full-stack web application for creating, managing, customizing, 
 
 ### Homepage
 
-![ResumeFlow Homepage](./screenshots/image1.png)
+![ResumeFlow Homepage]
 
 ### Resume Builder CTA Section
 
-![Resume Builder CTA Section](./screenshots/image2.png)
+
 
 ## Tech Stack
 
@@ -64,7 +64,7 @@ resume-flow/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/bhanu-joshi01/resume-flow.git
+git clone https://github.com/priyanshubohra10/resume-flow.git
 cd resume-flow
 ```
 
@@ -148,9 +148,9 @@ ResumeFlow supports:
 
 ## Author
 
-**Bhanu Joshi**
+**Priyanshu Bohra**
 
 BCA (AI & ML) | Full-Stack Web Developer
 
-GitHub: [@bhanu-joshi01](https://github.com/bhanu-joshi01)
+GitHub: [@priyanshubohra10](https://github.com/priyanshubohra10)
 
